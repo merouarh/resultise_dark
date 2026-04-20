@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aviso Legal — RESULTISE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg:        #ffffff;
+      --bg2:       #f4f7fb;
+      --surface:   #ffffff;
+      --border:    rgba(0,0,0,0.08);
+      --accent:    #0070e0;
+      --accent2:   #0099cc;
+      --text:      #1a2233;
+      --muted:     #6b7a96;
+      --white:     #ffffff;
+      --font-display: 'Syne', sans-serif;
+      --font-body:    'DM Sans', sans-serif;
+      --r-sm: 6px;
+      --r-md: 12px;
+      --r-lg: 20px;
+      --max: 1120px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--font-body); background: var(--bg); color: var(--text); line-height: 1.6; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+    a { color: var(--accent); text-decoration: none; transition: color 0.2s; }
+    a:hover { color: var(--accent2); }
+
+    .container { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 clamp(20px, 5vw, 60px); }
+
+    nav { position: sticky; top: 0; z-index: 100; padding: 20px 0; background: rgba(255,255,255,0.92); backdrop-filter: blur(20px); border-bottom: 1px solid var(--border); }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; }
+    .logo { font-family: var(--font-display); font-weight: 800; font-size: 1.35rem; letter-spacing: 0.06em; color: var(--text); text-decoration: none; }
+    .logo span { color: var(--accent); }
+    .nav-back { display: inline-flex; align-items: center; gap: 8px; font-size: 0.85rem; color: var(--muted); font-family: var(--font-display); font-weight: 600; transition: color 0.2s; }
+    .nav-back:hover { color: var(--accent); }
+    .nav-back svg { transition: transform 0.2s; }
+    .nav-back:hover svg { transform: translateX(-3px); }
+
+    .page-hero { background: var(--bg2); padding: clamp(60px, 8vw, 100px) 0 clamp(40px, 5vw, 60px); border-bottom: 1px solid var(--border); }
+    .page-eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin-bottom: 16px; }
+    .page-eyebrow::before { content: ''; display: block; width: 22px; height: 2px; background: var(--accent); border-radius: 2px; }
+    .page-title { font-family: var(--font-display); font-weight: 800; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.1; color: var(--text); letter-spacing: -0.02em; margin-bottom: 16px; }
+    .page-meta { font-size: 0.85rem; color: var(--muted); }
+
+    .legal-content { max-width: 780px; margin: 0 auto; padding: clamp(50px, 7vw, 90px) 0; }
+    .legal-section { margin-bottom: 48px; }
+    .legal-section:last-child { margin-bottom: 0; }
+
+    h2 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.25rem;
+      color: var(--text);
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    h2 .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px; height: 28px;
+      border-radius: 50%;
+      background: rgba(0,112,224,0.08);
+      border: 1px solid rgba(0,112,224,0.2);
+      font-size: 0.75rem;
+      font-weight: 800;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+    p { font-size: 0.95rem; color: var(--muted); line-height: 1.8; margin-bottom: 14px; }
+    p:last-child { margin-bottom: 0; }
+    ul { list-style: none; margin: 12px 0; }
+    ul li { font-size: 0.95rem; color: var(--muted); line-height: 1.7; padding: 6px 0 6px 22px; position: relative; }
+    ul li::before { content: ''; position: absolute; left: 0; top: 15px; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); opacity: 0.5; }
+
+    .info-box { background: rgba(0,112,224,0.05); border: 1px solid rgba(0,112,224,0.15); border-radius: var(--r-md); padding: 20px 24px; margin: 20px 0; }
+    .info-box p { color: var(--text); font-size: 0.88rem; margin: 0; }
+    .info-box strong { color: var(--accent); }
+
+    .contact-block { background: var(--bg2); border: 1px solid var(--border); border-radius: var(--r-lg); padding: 28px 32px; margin-top: 20px; }
+    .contact-block p { margin-bottom: 6px; }
+    .contact-block p:last-child { margin-bottom: 0; }
+
+    footer { padding: 40px 0; border-top: 1px solid var(--border); background: var(--bg2); }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 20px; }
+    .footer-copy { font-size: 0.8rem; color: var(--muted); }
+    .footer-links { display: flex; gap: 24px; }
+    .footer-links a { font-size: 0.8rem; color: var(--muted); transition: color 0.2s; }
+    .footer-links a:hover { color: var(--accent); }
+
+    @media (max-width: 600px) { .legal-content { padding: 40px 0; } }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="container nav-inner">
+    <a href="index.html" class="logo">RESULT<span>ISE</span></a>
+    <a href="index.html" class="nav-back">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 4L6 8l4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Volver al inicio
+    </a>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="container">
+    <div class="page-eyebrow">Legal</div>
+    <h1 class="page-title">Aviso Legal</h1>
+    <p class="page-meta">Última actualización: 1 de enero de 2025 · RESULTISE</p>
+  </div>
+</div>
+
+<div class="container">
+  <div class="legal-content">
+
+    <div class="legal-section">
+      <h2><span class="num">1</span> Identificación del Titular</h2>
+      <p>En cumplimiento con el deber de información recogido en el artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y del Comercio Electrónico (LSSICE), a continuación se facilitan los datos del titular del presente sitio web:</p>
+      <div class="contact-block">
+        <p><strong>Denominación:</strong> RESULTISE</p>
+        <p><strong>Actividad:</strong> Servicios de marketing y captación de pacientes para clínicas dentales</p>
+        <p><strong>Ámbito de actuación:</strong> España</p>
+        <p><strong>Correo electrónico:</strong> <a href="mailto:info@resultise.com">info@resultise.com</a></p>
+        <p><strong>Sitio web:</strong> <a href="index.html">resultise.com</a></p>
+      </div>
+    </div>
+
+    <div class="legal-section">
+      <h2><span class="num">2</span> Objeto y Ámbito de Aplicación</h2>
+      <p>El presente Aviso Legal regula el acceso, navegación y uso del sitio web de RESULTISE (en adelante, "el Sitio Web"), así como las responsabilidades derivadas de la utilización de sus contenidos.</p>
+      <p>El acceso al Sitio Web implica la aceptación plena y sin reservas de todas las disposiciones incluidas en este Aviso Legal. Si usted no está de acuerdo con alguna de las condiciones aquí establecidas, le rogamos que abandone el Sitio Web.</p>
+      <p>RESULTISE se reserva el derecho a modificar en cualquier momento el presente Aviso Legal, siendo responsabilidad del usuario su consulta periódica.</p>
+    </div>
+
+    <div class="legal-section">
+      <h2><span class="num">3</span> Condiciones de Acceso y Uso</h2>
+      <p>El acceso al Sitio Web es gratuito. Los usuarios se comprometen a hacer un uso adecuado y lícito del Sitio Web, de conformidad con la legislación vigente, la moral, el orden público y el presente Aviso Legal.</p>
+      <p>Queda expresamente prohibido:</p>
+      <ul>
+        <li>Utilizar el Sitio Web con fines ilegales, fraudulentos o contrarios a la buena fe.</li>
+        <li>Difundir contenidos de carácter racista, xenófobo, pornográfico o que vulneren los derechos fundamentales de las personas.</li>
+        <li>Realizar actividades de publicidad no solicitada o spam a través del Sitio Web.</li>
+        <li>Reproducir, distribuir o modificar los contenidos del Sitio Web sin autorización expresa de RESULTISE.</li>
+        <li>Introducir o difundir virus informáticos o cualquier otro sistema capaz de ocasionar daños en los sistemas de información de RESULTISE o de terceros.</li>
+        <li>Intentar acceder o acceder a las cuentas, sistemas o redes de RESULTISE sin autorización.</li>
+      </ul>
+    </div>
+
+    <div class="legal-section">
+      <h2><span class="num">4</span> Propiedad Intelectual e Industrial</h2>
+      <p>Todos los contenidos del Sitio Web — incluyendo, sin carácter limitativo, textos, fotografías, gráficos, imágenes, iconos, tecnología, software, enlaces y demás contenidos audiovisuales o sonoros, así como su diseño gráfico y códigos fuente — son propiedad intelectual de RESULTISE o de terceros, sin que puedan entenderse cedidos al usuario ninguno de los derechos de explotación sobre los mismos más allá de lo estrictamente necesario para el correcto uso del Sitio Web.</p>
+      <p>La denominación, logotipos y marcas comerciales de RESULTISE están protegidos como signos distintivos. Queda prohibida su reproducción, imitación, utilización o inserción de estos signos sin la debida autorización.</p>
+      <div class="info-box">
+        <p>Cualquier infracción de los derechos de propiedad intelectual o industrial de RESULTISE dará lugar al ejercicio de las acciones legales oportunas.</p>
+      </div>
+    </div>
+
+    <div class="legal-section">
+      <h2><span class="num">5</span> Exclusión de Garantías y Responsabilidad</h2>
+      <p>RESULTISE no garantiza la disponibilidad y continuidad del funcionamiento del Sitio Web. Cuando ello sea razonablemente posible, RESULTISE advertirá previamente de las interrupciones en el funcionamiento del mismo.</p>
+      <p>RESULTISE tampoco garantiza la utilidad del Sitio Web ni de los contenidos para ninguna actividad en particular, ni su infalibilidad, ni la ausencia de errores en dichos contenidos, ni que el usuario pueda efectivamente utilizar el Sitio Web o acceder a las distintas páginas web que forman el Sitio Web.</p>
+      <p>RESULTISE excluye, con las excepciones contempladas en la legislación vigente, cualquier responsabilidad por los daños y perjuicios de cualquier naturaleza que puedan derivarse de:</p>
+      <ul>
+        <li>La falta de disponibilidad, continuidad o accesibilidad al Sitio Web.</li>
+        <li>La defraudación de las expectativas generadas por el contenido del Sitio Web.</li>
+        <li>Los contenidos facilitados por terceros a través del Sitio Web.</li>
+        <li>La transmisión de virus o de otros elementos lesivos a través del Sitio Web.</li>
+        <li>Los daños producidos a equipos informáticos durante el acceso al Sitio Web.</li>
+      </ul>
+    </div>
+
+    <div class="legal-section">
+      <h2><span class="num">6</span> Enlaces a Terceros</h2>
+      <p>El Sitio Web puede contener enlaces a sitios web de terceros. RESULTISE no tiene control sobre dichos sitios ni asume responsabilidad alguna respecto a los contenidos, información o servicios que pudieran ofrecerse a través de los mismos.</p>
+      <p>La inclusión de enlaces externos en el Sitio Web no implica la existencia de relación alguna entre RESULTISE y el titular del sitio enlazado, ni la aceptación o aprobación por parte de RESULTISE de sus contenidos o servicios.</p>
+    </div>
+
+    <div class="legal-section">
+      <h2><span class="num">7</span> Política de Cookies</h2>
+      <p>El Sitio Web utiliza cookies propias y de terceros para mejorar la experiencia de navegación y ofrecer contenidos y funcionalidades personalizadas. Al continuar navegando por el Sitio Web, el usuario acepta el uso de cookies conforme a lo establecido en nuestra Política de Privacidad.</p>
+      <p>El usuario puede configurar su navegador para aceptar, rechazar o eliminar las cookies en cualquier momento. No obstante, algunas funcionalidades del Sitio Web pueden quedar afectadas en caso de desactivar las cookies.</p>
+    </div>
+
+    <div class="legal-section">
+      <h2><span class="num">8</span> Legislación Aplicable y Jurisdicción</h2>
+      <p>Las presentes condiciones se rigen e interpretan de acuerdo con la legislación española. Para la resolución de cualquier controversia que pudiera surgir con motivo de la interpretación o aplicación de este Aviso Legal, RESULTISE y el usuario, con renuncia a cualquier otro fuero que pudiera corresponderles, se someten a los Juzgados y Tribunales de España.</p>
+      <div class="info-box">
+        <p>En caso de que el usuario tenga la condición de consumidor, la legislación aplicable será la del lugar de residencia del consumidor, de acuerdo con la normativa comunitaria vigente.</p>
+      </div>
+    </div>
+
+    <div class="legal-section">
+      <h2><span class="num">9</span> Modificaciones del Aviso Legal</h2>
+      <p>RESULTISE se reserva el derecho a realizar las modificaciones que considere oportunas en el presente Aviso Legal, pudiendo cambiar, suprimir o añadir tanto los contenidos y servicios que se presten a través del Sitio Web como la forma en la que estos aparezcan presentados o localizados.</p>
+      <p>Dichos cambios deberán ser aceptados por el usuario cada vez que acceda al Sitio Web, entendiéndose que si el usuario accede al Sitio Web con posterioridad a la entrada en vigor de los cambios realizados, habrá aceptado las nuevas condiciones.</p>
+    </div>
+
+    <div class="legal-section">
+      <h2><span class="num">10</span> Contacto</h2>
+      <p>Para cualquier consulta relacionada con el presente Aviso Legal, puede ponerse en contacto con nosotros a través de los siguientes medios:</p>
+      <div class="contact-block">
+        <p><strong>Email:</strong> <a href="mailto:info@resultise.com">info@resultise.com</a></p>
+        <p><strong>Web:</strong> <a href="index.html">resultise.com</a></p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <div class="container footer-inner">
+    <a href="index.html" class="logo" style="font-family:var(--font-display);font-weight:800;font-size:1.2rem;letter-spacing:0.06em;color:var(--text);text-decoration:none;">RESULT<span style="color:var(--accent);">ISE</span></a>
+    <div class="footer-copy">© 2025 RESULTISE · España</div>
+    <div class="footer-links">
+      <a href="politica-privacidad.html">Política de Privacidad</a>
+      <a href="aviso-legal.html">Aviso Legal</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad — RESULTISE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg:        #ffffff;
+      --bg2:       #f4f7fb;
+      --surface:   #ffffff;
+      --border:    rgba(0,0,0,0.08);
+      --accent:    #0070e0;
+      --accent2:   #0099cc;
+      --text:      #1a2233;
+      --muted:     #6b7a96;
+      --white:     #ffffff;
+      --font-display: 'Syne', sans-serif;
+      --font-body:    'DM Sans', sans-serif;
+      --r-sm: 6px;
+      --r-md: 12px;
+      --r-lg: 20px;
+      --max: 1120px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--font-body); background: var(--bg); color: var(--text); line-height: 1.6; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+    a { color: var(--accent); text-decoration: none; transition: color 0.2s; }
+    a:hover { color: var(--accent2); }
+
+    .container { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 clamp(20px, 5vw, 60px); }
+
+    /* NAV */
+    nav { position: sticky; top: 0; z-index: 100; padding: 20px 0; background: rgba(255,255,255,0.92); backdrop-filter: blur(20px); border-bottom: 1px solid var(--border); }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; }
+    .logo { font-family: var(--font-display); font-weight: 800; font-size: 1.35rem; letter-spacing: 0.06em; color: var(--text); text-decoration: none; }
+    .logo span { color: var(--accent); }
+    .nav-back { display: inline-flex; align-items: center; gap: 8px; font-size: 0.85rem; color: var(--muted); font-family: var(--font-display); font-weight: 600; transition: color 0.2s; }
+    .nav-back:hover { color: var(--accent); }
+    .nav-back svg { transition: transform 0.2s; }
+    .nav-back:hover svg { transform: translateX(-3px); }
+
+    /* HERO */
+    .page-hero { background: var(--bg2); padding: clamp(60px, 8vw, 100px) 0 clamp(40px, 5vw, 60px); border-bottom: 1px solid var(--border); }
+    .page-eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin-bottom: 16px; }
+    .page-eyebrow::before { content: ''; display: block; width: 22px; height: 2px; background: var(--accent); border-radius: 2px; }
+    .page-title { font-family: var(--font-display); font-weight: 800; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.1; color: var(--text); letter-spacing: -0.02em; margin-bottom: 16px; }
+    .page-meta { font-size: 0.85rem; color: var(--muted); }
+
+    /* CONTENT */
+    .legal-content { max-width: 780px; margin: 0 auto; padding: clamp(50px, 7vw, 90px) 0; }
+
+    .legal-section { margin-bottom: 48px; }
+    .legal-section:last-child { margin-bottom: 0; }
+
+    h2 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.25rem;
+      color: var(--text);
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    h2 .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px; height: 28px;
+      border-radius: 50%;
+      background: rgba(0,112,224,0.08);
+      border: 1px solid rgba(0,112,224,0.2);
+      font-size: 0.75rem;
+      font-weight: 800;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+    p { font-size: 0.95rem; color: var(--muted); line-height: 1.8; margin-bottom: 14px; }
+    p:last-child { margin-bottom: 0; }
+    ul { list-style: none; margin: 12px 0; }
+    ul li { font-size: 0.95rem; color: var(--muted); line-height: 1.7; padding: 6px 0 6px 22px; position: relative; }
+    ul li::before { content: ''; position: absolute; left: 0; top: 15px; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); opacity: 0.5; }
+
+    .info-box {
+      background: rgba(0,112,224,0.05);
+      border: 1px solid rgba(0,112,224,0.15);
+      border-radius: var(--r-md);
+      padding: 20px 24px;
+      margin: 20px 0;
+    }
+    .info-box p { color: var(--text); font-size: 0.88rem; margin: 0; }
+    .info-box strong { color: var(--accent); }
+
+    .contact-block {
+      background: var(--bg2);
+      border: 1px solid var(--border);
+      border-radius: var(--r-lg);
+      padding: 28px 32px;
+      margin-top: 20px;
+    }
+    .contact-block p { margin-bottom: 6px; }
+    .contact-block p:last-child { margin-bottom: 0; }
+
+    /* FOOTER */
+    footer { padding: 40px 0; border-top: 1px solid var(--border); background: var(--bg2); }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 20px; }
+    .footer-copy { font-size: 0.8rem; color: var(--muted); }
+    .footer-links { display: flex; gap: 24px; }
+    .footer-links a { font-size: 0.8rem; color: var(--muted); transition: color 0.2s; }
+    .footer-links a:hover { color: var(--accent); }
+
+    @media (max-width: 600px) {
+      .legal-content { padding: 40px 0; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="container nav-inner">
+    <a href="index.html" class="logo">RESULT<span>ISE</span></a>
+    <a href="index.html" class="nav-back">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 4L6 8l4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Volver al inicio
+    </a>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="container">
+    <div class="page-eyebrow">Legal</div>
+    <h1 class="page-title">Política de Privacidad</h1>
+    <p class="page-meta">Última actualización: 1 de enero de 2025 · RESULTISE</p>
+  </div>
+</div>
+
+<div class="container">
+  <div class="legal-content">
+
+    <div class="legal-section">
+      <h2><span class="num">1</span> Responsable del Tratamiento</h2>
+      <p>En cumplimiento del Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo (RGPD) y de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD), le informamos que el responsable del tratamiento de sus datos personales es:</p>
+      <div class="contact-block">
+        <p><strong>Denominación social:</strong> RESULTISE</p>
+        <p><strong>Actividad:</strong> Sistema de captación de pacientes para clínicas dentales</p>
+        <p><strong>Territorio:</strong> España</p>
+        <p><strong>Correo electrónico de contacto:</strong> <a href="mailto:privacidad@resultise.com">privacidad@resultise.com</a></p>
+      </div>
+    </div>
+
+    <div class="legal-section">
+      <h2><span class="num">2</span> Datos que Recopilamos</h2>
+      <p>A través del formulario de contacto y reserva de llamada disponible en nuestro sitio web, recopilamos los siguientes datos personales:</p>
+      <ul>
+        <li>Nombre y apellidos del profesional o propietario de la clínica</li>
+        <li>Nombre de la clínica dental</li>
+        <li>Correo electrónico profesional</li>
+        <li>Número de teléfono de contacto</li>
+        <li>Ciudad donde se ubica la clínica</li>
+        <li>Información sobre el volumen actual de pacientes</li>
+        <li>Objetivos y observaciones adicionales facilitadas voluntariamente</li>
+      </ul>
+      <p>Adicionalmente, nuestro sitio web puede recopilar de forma automática datos de navegación como la dirección IP, tipo de navegador, páginas visitadas y duración de la visita, con fines estadísticos y de mejora del servicio.</p>
+    </div>
+
+    <div class="legal-section">
+      <h2><span class="num">3</span> Finalidad del Tratamiento</h2>
+      <p>Los datos personales que nos facilita serán tratados con las siguientes finalidades:</p>
+      <ul>
+        <li><strong>Gestión de solicitudes:</strong> Atender su solicitud de información o reserva de llamada estratégica gratuita.</li>
+        <li><strong>Comunicación comercial:</strong> Contactarle para presentarle los servicios de RESULTISE y determinar si existe encaje con sus necesidades.</li>
+        <li><strong>Prestación del servicio:</strong> En caso de formalizar una relación contractual, gestionar y ejecutar los servicios contratados.</li>
+        <li><strong>Mejora del servicio:</strong> Analizar de forma agregada y anonimizada la procedencia e intereses de nuestros contactos para mejorar nuestra oferta.</li>
+      </ul>
+    </div>
+
+    <div class="legal-section">
+      <h2><span class="num">4</span> Base Legal del Tratamiento</h2>
+      <p>El tratamiento de sus datos se fundamenta en las siguientes bases jurídicas:</p>
+      <ul>
+        <li><strong>Consentimiento del interesado</strong> (art. 6.1.a RGPD): otorgado al cumplimentar y enviar el formulario de contacto.</li>
+        <li><strong>Ejecución de un contrato</strong> (art. 6.1.b RGPD): cuando el tratamiento es necesario para la prestación de los servicios solicitados.</li>
+        <li><strong>Interés legítimo</strong> (art. 6.1.f RGPD): para el mantenimiento de la relación comercial y el envío de comunicaciones relacionadas con nuestros servicios.</li>
+      </ul>
+    </div>
+
+    <div class="legal-section">
+      <h2><span class="num">5</span> Conservación de los Datos</h2>
+      <p>Sus datos personales se conservarán durante el tiempo necesario para cumplir con la finalidad para la que fueron recogidos y para determinar las posibles responsabilidades que se pudieran derivar de dicha finalidad.</p>
+      <div class="info-box">
+        <p>Con carácter general, conservamos los datos de contacto durante un período de <strong>3 años</strong> desde la última interacción, salvo que usted ejerza su derecho de supresión antes de dicho plazo.</p>
+      </div>
+      <p>En el caso de clientes con contrato vigente, los datos necesarios para la gestión fiscal y contable se conservarán durante los plazos legalmente establecidos (mínimo 5 años según la normativa mercantil y tributaria española).</p>
+    </div>
+
+    <div class="legal-section">
+      <h2><span class="num">6</span> Cesión de Datos a Terceros</h2>
+      <p>RESULTISE no vende, alquila ni cede sus datos personales a terceros con fines comerciales propios. No obstante, podemos compartir sus datos con los siguientes terceros en el marco de la prestación del servicio:</p>
+      <ul>
+        <li><strong>Proveedores de herramientas tecnológicas:</strong> plataformas de gestión de CRM, email marketing y automatización (con quienes mantenemos acuerdos de tratamiento de datos conforme al RGPD).</li>
+        <li><strong>Google LLC:</strong> para la gestión de campañas publicitarias a través de Google Ads y el almacenamiento de datos de formulario en Google Sheets, conforme a las condiciones de privacidad de Google.</li>
+        <li><strong>Autoridades competentes:</strong> cuando así lo exija la legislación vigente o una resolución judicial.</li>
+      </ul>
+    </div>
+
+    <div class="legal-section">
+      <h2><span class="num">7</span> Sus Derechos</h2>
+      <p>De acuerdo con la normativa vigente en materia de protección de datos, usted tiene derecho a:</p>
+      <ul>
+        <li><strong>Acceso:</strong> conocer qué datos personales tratamos sobre usted.</li>
+        <li><strong>Rectificación:</strong> solicitar la corrección de datos inexactos o incompletos.</li>
+        <li><strong>Supresión:</strong> solicitar la eliminación de sus datos cuando ya no sean necesarios para los fines para los que fueron recogidos.</li>
+        <li><strong>Limitación del tratamiento:</strong> solicitar que suspendamos el tratamiento de sus datos en determinadas circunstancias.</li>
+        <li><strong>Portabilidad:</strong> recibir sus datos en un formato estructurado y de uso común.</li>
+        <li><strong>Oposición:</strong> oponerse al tratamiento de sus datos basado en el interés legítimo.</li>
+        <li><strong>Retirada del consentimiento:</strong> en cualquier momento, sin que ello afecte a la licitud del tratamiento basado en el consentimiento previo a su retirada.</li>
+      </ul>
+      <p>Para ejercer cualquiera de estos derechos, puede dirigirse a nosotros mediante correo electrónico a <a href="mailto:privacidad@resultise.com">privacidad@resultise.com</a>, indicando su nombre, apellidos y una copia de su documento de identidad. Atenderemos su solicitud en un plazo máximo de 30 días.</p>
+      <p>Asimismo, si considera que el tratamiento de sus datos vulnera la normativa vigente, tiene derecho a presentar una reclamación ante la <strong>Agencia Española de Protección de Datos (AEPD)</strong> a través de <a href="https://www.aepd.es" target="_blank" rel="noopener">www.aepd.es</a>.</p>
+    </div>
+
+    <div class="legal-section">
+      <h2><span class="num">8</span> Seguridad de los Datos</h2>
+      <p>RESULTISE ha adoptado las medidas técnicas y organizativas necesarias para garantizar la seguridad e integridad de los datos personales que tratamos, así como para evitar su pérdida, alteración o acceso no autorizado. Entre dichas medidas se encuentran:</p>
+      <ul>
+        <li>Cifrado de las comunicaciones mediante protocolo HTTPS/SSL.</li>
+        <li>Control de acceso restringido a los datos personales.</li>
+        <li>Acuerdos de confidencialidad con el personal y colaboradores.</li>
+        <li>Revisión periódica de las medidas de seguridad implementadas.</li>
+      </ul>
+    </div>
+
+    <div class="legal-section">
+      <h2><span class="num">9</span> Cookies</h2>
+      <p>Nuestro sitio web puede utilizar cookies propias y de terceros con fines técnicos, analíticos y publicitarios. Al navegar por el sitio, usted acepta el uso de cookies conforme a nuestra política de cookies.</p>
+      <p>Puede configurar su navegador para rechazar todas o algunas cookies, o para que le avise cuando los sitios web establezcan o accedan a cookies. Si desactiva o rechaza las cookies, tenga en cuenta que algunas partes de este sitio web pueden volverse inaccesibles o no funcionar correctamente.</p>
+    </div>
+
+    <div class="legal-section">
+      <h2><span class="num">10</span> Modificaciones de esta Política</h2>
+      <p>RESULTISE se reserva el derecho a modificar la presente Política de Privacidad para adaptarla a novedades legislativas, jurisprudenciales o de interpretación de la Agencia Española de Protección de Datos. En tal caso, anunciaremos los cambios con antelación razonable.</p>
+      <p>Le recomendamos revisar periódicamente esta página para mantenerse informado sobre cómo protegemos su información.</p>
+    </div>
+
+    <div class="legal-section">
+      <h2><span class="num">11</span> Contacto</h2>
+      <p>Si tiene alguna duda sobre esta Política de Privacidad o sobre el tratamiento de sus datos personales, puede contactarnos a través de los siguientes medios:</p>
+      <div class="contact-block">
+        <p><strong>Email:</strong> <a href="mailto:privacidad@resultise.com">privacidad@resultise.com</a></p>
+        <p><strong>Web:</strong> <a href="index.html">resultise.com</a></p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <div class="container footer-inner">
+    <a href="index.html" class="logo" style="font-family:var(--font-display);font-weight:800;font-size:1.2rem;letter-spacing:0.06em;color:var(--text);text-decoration:none;">RESULT<span style="color:var(--accent);">ISE</span></a>
+    <div class="footer-copy">© 2025 RESULTISE · España</div>
+    <div class="footer-links">
+      <a href="politica-privacidad.html">Política de Privacidad</a>
+      <a href="aviso-legal.html">Aviso Legal</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
